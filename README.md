@@ -25,10 +25,11 @@ A web lab assignment: a Bootstrap-based grievance submission form with client-si
 
 See `SETUP.md` for full local and InfinityFree hosting steps.
 
-## Database screenshot
+## FORM SUBMISSION
+<img width="678" height="464" alt="Screenshot 2026-12-18 220054" src="https://github.com/user-attachments/assets/66ef1a9c-65f7-41a6-a5ff-49b2402f5f01" />
 
+## Database Screenshot
 The `grievances` table after a test submission:
 
-![Database screenshot](docs/screenshots/database.png)
+<img width="1907" height="917" alt="Screenshot 2026-12-18 220423" src="https://github.com/user-attachments/assets/a0c44bec-7586-40ad-9247-684db045faa0" />
 
-> Placeholder: replace `docs/screenshots/database.png` with a screenshot of the `grievances` table (e.g. from phpMyAdmin) showing a submitted record.
